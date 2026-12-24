@@ -2,7 +2,7 @@
 
 The connector is a remote MCP server: **`https://jobs.guaqai.me/mcp`** (Streamable HTTP). Sign in with OAuth in the browser (an Employed account: free accounts get a limited trial of calls, Pro or Ultimate for regular use). Every host below signs in that way. For a host without OAuth, the API-key setup is at <https://jobs.guaqai.me/docs>. The skills, agents and commands add know-how on top; the connector alone already works.
 
-Commands below were checked against each platform's documentation on 2026-10-11; see [MARKETPLACES.md](MARKETPLACES.md) for sources. Where a platform has no command-line install, the UI steps are given.
+Commands below were checked against each platform's documentation on 2026-10-11. Where a platform has no command-line install, the UI steps are given.
 
 ## Agents with plugin marketplaces
 
@@ -121,7 +121,7 @@ Submitted as a plugin from this repository (`.minimax-plugin/plugin.json`). The 
 
 ### Microsoft 365 Copilot Cowork
 
-Upload the package built by `scripts/build.py zip` (`employed-m365-cowork.zip`) as a custom app, or share it from the Microsoft 365 admin center. It contains the five skills and the remote connector. Cowork creates the OAuth client automatically through dynamic client registration.
+Upload the package built by `scripts/build.py zip` (`employed-m365-cowork.zip`) as a custom app, or share it from the Microsoft 365 admin center. It contains the six skills and the remote connector. Cowork creates the OAuth client automatically through dynamic client registration.
 
 ## Hosts that only need the MCP URL
 

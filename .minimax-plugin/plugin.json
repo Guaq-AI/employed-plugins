@@ -2,10 +2,9 @@
   "schemaVersion": 1,
   "name": "employed",
   "displayName": "Employed by Guaq AI",
-  "version": "1.4.1",
+  "version": "1.5.1",
   "description": "Search live jobs verified on real employer ATS boards, research employers' hiring, and brief hiring markets with Employed by Guaq AI.",
   "author": "Guaq AI",
-  "icon": "assets/icon-512.png",
   "category": "Business",
   "exampleQueries": [
     "Set up my Employed profile from this CV and show my best matches.",
@@ -21,6 +20,9 @@
     "skills/job-search-from-resume/SKILL.md",
     "skills/employer-research/SKILL.md",
     "skills/hiring-market-brief/SKILL.md",
-    "skills/application-tracker/SKILL.md"
+    "skills/application-tracker/SKILL.md",
+    "skills/hiring-intelligence/SKILL.md",
+    "skills/resume-tailor/SKILL.md",
+    "skills/auto-apply/SKILL.md"
   ]
 }
