@@ -1,6 +1,0 @@
-dist/
-node_modules/
-__pycache__/
-*.pem
-secrets/
-evals/results/
